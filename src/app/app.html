@@ -1,0 +1,13 @@
+<h1>앵귤러 최신 구조 테스트</h1>
+<p>이건 Angular 17 버전이다.</p>
+
+<nav>
+  <a routerLink="/login" *ngIf="!auth.isLoggedIn">로그인</a>
+  <a routerLink="/dashboard" *ngIf="auth.isLoggedIn">대시보드</a>
+  <a routerLink="/about">어바웃</a>
+
+  <button type="button" (click)="auth.logout()" *ngIf="auth.isLoggedIn">로그아웃</button>
+</nav>
+
+<!-- 📍 여기서 페이지가 바뀜 -->
+<router-outlet></router-outlet>

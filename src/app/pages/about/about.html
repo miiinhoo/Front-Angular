@@ -1,0 +1,14 @@
+<h2>{{ appName }} </h2>
+<p> 만든사람 : {{ developer }}</p>
+<button (click)="showInfo()">정보 보기</button>
+
+<h2>*ngIf예제</h2>
+<button (click)="toggleLogin()">로그인 상태 토글</button>
+
+<p *ngIf="isLogin; else loggedOut">
+    로그인 중입니다.
+</p>
+
+<ng-template #loggedOut>
+        로그아웃 상태입니다.
+</ng-template>
